@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mody 약관 및 정책</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #6b7280;
+    --line: #ececf0;
+    --card: #f7f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101012;
+      --fg: #ececee;
+      --muted: #9a9aa2;
+      --line: #26262b;
+      --card: #17171a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  a.item {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin-bottom: 12px;
+    font-weight: 600; font-size: 16px;
+  }
+  a.item span { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Mody</h1>
+  <p class="sub">약관 및 정책</p>
+  <a class="item" href="./privacy.html">개인정보처리방침<span>수집 항목 · 이용 · 보관 · 위탁</span></a>
+  <a class="item" href="./terms.html">이용약관<span>서비스 이용 조건 및 이용자 의무</span></a>
+  <a class="item" href="./account-deletion.html">계정 삭제 안내<span>탈퇴 방법 및 데이터 처리</span></a>
+</div>
+</body>
+</html>
